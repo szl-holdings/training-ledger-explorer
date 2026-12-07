@@ -1,0 +1,10 @@
+# szl_router service registration - training-ledger-explorer
+service: training-ledger-explorer
+kind: tool
+provider_routes:
+  assistant: szl-nemotron        # NVIDIA Nemotron-3-Nano-30B-A3B via HF router
+  reviewer: kimi-k3.1-pro        # Kimi Pro workhorse (governing reviewer)
+usage: |
+  Enumerates and sha-verifies SZL Holdings training-ledger receipts
+  (wave-logs). The assistant route answers questions about laps; the
+  reviewer route audits publish claims before they are recorded.

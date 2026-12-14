@@ -4,7 +4,18 @@ Live explorer for the SZL Holdings training ledger: enumerates and sha-verifies 
 
 Every training lap, eval verdict, and governed action in the estate publishes a receipt. This tool makes the ledger human-readable and investor-friendly: one command lists the day's laps, one command proves a receipt on the Hub is byte-identical to a local artifact.
 
+## Scope and data boundary
+
+The repository enumerates and sha-verifies lap receipts published to the SZLHOLDINGS/wave-logs dataset. Whether it is non-clinical, accepts patient data, or handles PHI is UNKNOWN.
+
 ## Install
+
+## What this is NOT
+
+- It is not documented as supporting receipt sources other than SZLHOLDINGS/wave-logs; such support is UNKNOWN.
+- It is not documented as creating, editing, or publishing receipts; those capabilities are UNKNOWN.
+- It is not documented as a general-purpose file comparator; the stated verification compares a local file with its Hub copy.
+- It is not documented for clinical use; clinical status, patient-data handling, and PHI handling are UNKNOWN.
 
 ```bash
 pip install .
